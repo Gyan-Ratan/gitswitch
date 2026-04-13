@@ -1,0 +1,21 @@
+# gitswitch batch clone example
+# Format: <url> → <account-nickname>
+# Lines starting with # are comments
+# Nickname must match one already set up via: gitswitch setup
+
+# ── Personal repos ───────────────────────────────────────
+https://github.com/Gyan-Ratan/portfolio.git → personal
+https://github.com/Gyan-Ratan/dotfiles.git → personal
+
+# ── Work repos ───────────────────────────────────────────
+https://github.com/mycompany/backend.git → work
+https://github.com/mycompany/frontend.git → work
+
+# ── Client repos ─────────────────────────────────────────
+https://github.com/HautMondeAdmin/miww-website.git → hautmonde
+
+# ── GitLab repos ─────────────────────────────────────────
+# https://gitlab.com/myorg/project.git → work
+
+# ── Bitbucket repos ──────────────────────────────────────
+# https://bitbucket.org/myteam/repo.git → work

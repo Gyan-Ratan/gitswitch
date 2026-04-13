@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  gitswitch:
+    build: .
+    image: gitswitch:latest
+    stdin_open: true
+    tty: true
+    volumes:
+      - ~/.ssh:/root/.ssh:ro
+      - ~/.gitconfig:/root/.gitconfig
+      - ~/.config/git:/root/.config/git
+      - ~/.gitswitch:/root/.gitswitch
+      - ~/Workspace:/root/Workspace
+    environment:
+      - TERM=xterm-256color

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitswitch"
+version = "1.0.0"
+description = "Multi-account Git manager — automate SSH keys, git configs, and repo cloning across GitHub, GitLab, and Bitbucket"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Gyan Ratan", email = "gofficial636@gmail.com" }]
+keywords = [
+    "git", "ssh", "github", "gitlab", "bitbucket",
+    "multi-account", "developer-tools", "cli", "productivity"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Topic :: Utilities",
+]
+dependencies = ["rich>=13.0"]
+
+[project.urls]
+Homepage = "https://github.com/Gyan-Ratan/gitswitch"
+Documentation = "https://github.com/Gyan-Ratan/gitswitch#readme"
+"Bug Tracker" = "https://github.com/Gyan-Ratan/gitswitch/issues"
+
+[project.scripts]
+gitswitch = "gitswitch:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gitswitch*", "modules*", "utils*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md", "*.txt"]
